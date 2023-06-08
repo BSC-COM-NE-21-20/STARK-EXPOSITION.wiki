@@ -1,0 +1,1 @@
+![stark exposition](https://static.wikia.nocookie.net/marvelmovies/images/6/60/StarkExpoLogo-IM2.png/revision/latest?cb=20141121062825)
